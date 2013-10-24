@@ -1,0 +1,11 @@
+Welcome to the Blowmorph wiki!
+
+To set up pre-commit hook for style checking add the following to .git/hooks/pre-commit:
+{{{
+#!/bin/sh
+
+./checkstyle.py
+RESULT=$?
+[ $RESULT -ne 0 ] && exit 1
+exit 0
+}}}
