@@ -1,4 +1,6 @@
-Welcome to the blowmorph wiki!
+=== Demo ===
+
+The demo can be found in the [[Releases | https://github.com/xairy/blowmorph/releases]] section.
 
 === Coding style ===
 
