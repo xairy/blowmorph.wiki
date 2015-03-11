@@ -19,14 +19,14 @@ exit 0
 
 # Screenshots
 
-![](screenshots/1.png)
+![](https://raw.githubusercontent.com/wiki/bmteam/blowmorph/screenshots/1.png)
 
-![](screenshots/2.png)
+![](https://raw.githubusercontent.com/wiki/bmteam/blowmorph/screenshots/2.png)
 
-![](screenshots/3.png)
+![](https://raw.githubusercontent.com/wiki/bmteam/blowmorph/screenshots/3.png)
 
-![](screenshots/4.png)
+![](https://raw.githubusercontent.com/wiki/bmteam/blowmorph/screenshots/4.png)
 
-![](screenshots/5.png)
+![](https://raw.githubusercontent.com/wiki/bmteam/blowmorph/screenshots/5.png)
 
 Have fun!
